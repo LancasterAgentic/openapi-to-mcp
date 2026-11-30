@@ -1,0 +1,332 @@
+{
+  "hub": {
+    "name": "UniversalMCP",
+    "website": "https://universalmcp.app",
+    "directory": "https://universalmcp.app/directory/",
+    "mcpUrl": "https://api.universalmcp.app/mcp",
+    "transport": "streamable-http",
+    "auth": "oauth2.1-dynamic-discovery",
+    "pricing": "100% free for everyone",
+    "operator": "Lancaster Agentic LLC",
+    "contact": "ops@universalmcp.app"
+  },
+  "vertical": "openapi-to-mcp",
+  "count": 35,
+  "servers": [
+    {
+      "slug": "stripe",
+      "name": "Stripe",
+      "category": "Finance & Billing",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/stripe",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/stripe",
+      "guideUrl": "https://universalmcp.app/mcp/stripe"
+    },
+    {
+      "slug": "shopify",
+      "name": "Shopify",
+      "category": "Ecommerce & Retail",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/shopify",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/shopify",
+      "guideUrl": "https://universalmcp.app/mcp/shopify"
+    },
+    {
+      "slug": "hubspot",
+      "name": "HubSpot",
+      "category": "CRM & Sales",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/hubspot",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/hubspot",
+      "guideUrl": "https://universalmcp.app/mcp/hubspot"
+    },
+    {
+      "slug": "salesforce",
+      "name": "Salesforce",
+      "category": "CRM & Sales",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/salesforce",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/salesforce",
+      "guideUrl": "https://universalmcp.app/mcp/salesforce"
+    },
+    {
+      "slug": "xero",
+      "name": "Xero",
+      "category": "Finance & Billing",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/xero",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/xero",
+      "guideUrl": "https://universalmcp.app/mcp/xero"
+    },
+    {
+      "slug": "quickbooks",
+      "name": "QuickBooks Online",
+      "category": "Finance & Billing",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/quickbooks",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/quickbooks",
+      "guideUrl": "https://universalmcp.app/mcp/quickbooks"
+    },
+    {
+      "slug": "slack",
+      "name": "Slack",
+      "category": "Communication",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/slack",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/slack",
+      "guideUrl": "https://universalmcp.app/mcp/slack"
+    },
+    {
+      "slug": "gmail",
+      "name": "Gmail",
+      "category": "Communication",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/gmail",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/gmail",
+      "guideUrl": "https://universalmcp.app/mcp/gmail"
+    },
+    {
+      "slug": "google-calendar",
+      "name": "Google Calendar",
+      "category": "Communication",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/google-calendar",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/google-calendar",
+      "guideUrl": "https://universalmcp.app/mcp/google-calendar"
+    },
+    {
+      "slug": "google-sheets",
+      "name": "Google Sheets",
+      "category": "Projects & Docs",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/google-sheets",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/google-sheets",
+      "guideUrl": "https://universalmcp.app/mcp/google-sheets"
+    },
+    {
+      "slug": "asana",
+      "name": "Asana",
+      "category": "Projects & Docs",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/asana",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/asana",
+      "guideUrl": "https://universalmcp.app/mcp/asana"
+    },
+    {
+      "slug": "jira",
+      "name": "Jira",
+      "category": "Projects & Docs",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/jira",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/jira",
+      "guideUrl": "https://universalmcp.app/mcp/jira"
+    },
+    {
+      "slug": "zendesk",
+      "name": "Zendesk",
+      "category": "Support",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/zendesk",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/zendesk",
+      "guideUrl": "https://universalmcp.app/mcp/zendesk"
+    },
+    {
+      "slug": "pipedrive",
+      "name": "Pipedrive",
+      "category": "CRM & Sales",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/pipedrive",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/pipedrive",
+      "guideUrl": "https://universalmcp.app/mcp/pipedrive"
+    },
+    {
+      "slug": "mailchimp",
+      "name": "Mailchimp",
+      "category": "CRM & Sales",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/mailchimp",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/mailchimp",
+      "guideUrl": "https://universalmcp.app/mcp/mailchimp"
+    },
+    {
+      "slug": "sendgrid",
+      "name": "SendGrid",
+      "category": "DevOps & IT/Security",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/sendgrid",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/sendgrid",
+      "guideUrl": "https://universalmcp.app/mcp/sendgrid"
+    },
+    {
+      "slug": "azure-devops",
+      "name": "Azure DevOps",
+      "category": "DevOps & IT/Security",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/azure-devops",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/azure-devops",
+      "guideUrl": "https://universalmcp.app/mcp/azure-devops"
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "category": "Projects & Docs",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/notion",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/notion",
+      "guideUrl": "https://universalmcp.app/mcp/notion"
+    },
+    {
+      "slug": "airtable",
+      "name": "Airtable",
+      "category": "Projects & Docs",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/airtable",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/airtable",
+      "guideUrl": "https://universalmcp.app/mcp/airtable"
+    },
+    {
+      "slug": "dropbox",
+      "name": "Dropbox",
+      "category": "Projects & Docs",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/dropbox",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/dropbox",
+      "guideUrl": "https://universalmcp.app/mcp/dropbox"
+    },
+    {
+      "slug": "monday-com",
+      "name": "Monday.com",
+      "category": "Projects & Docs",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/monday-com",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/monday-com",
+      "guideUrl": "https://universalmcp.app/mcp/monday-com"
+    },
+    {
+      "slug": "okta",
+      "name": "Okta",
+      "category": "Construction & Real Estate",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/okta",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/okta",
+      "guideUrl": "https://universalmcp.app/mcp/okta"
+    },
+    {
+      "slug": "fastly",
+      "name": "Fastly",
+      "category": "DevOps & IT/Security",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/fastly",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/fastly",
+      "guideUrl": "https://universalmcp.app/mcp/fastly"
+    },
+    {
+      "slug": "tailscale",
+      "name": "Tailscale",
+      "category": "AI, Data & Automation",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/tailscale",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/tailscale",
+      "guideUrl": "https://universalmcp.app/mcp/tailscale"
+    },
+    {
+      "slug": "hetzner-cloud",
+      "name": "Hetzner Cloud",
+      "category": "DevOps & IT/Security",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/hetzner-cloud",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/hetzner-cloud",
+      "guideUrl": "https://universalmcp.app/mcp/hetzner-cloud"
+    },
+    {
+      "slug": "linode",
+      "name": "Linode",
+      "category": "DevOps & IT/Security",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/linode",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/linode",
+      "guideUrl": "https://universalmcp.app/mcp/linode"
+    },
+    {
+      "slug": "personio",
+      "name": "Personio",
+      "category": "HR & Payroll",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/personio",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/personio",
+      "guideUrl": "https://universalmcp.app/mcp/personio"
+    },
+    {
+      "slug": "paylocity",
+      "name": "Paylocity",
+      "category": "HR & Payroll",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/paylocity",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/paylocity",
+      "guideUrl": "https://universalmcp.app/mcp/paylocity"
+    },
+    {
+      "slug": "shipengine",
+      "name": "ShipEngine",
+      "category": "E-Commerce & Retail",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/shipengine",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/shipengine",
+      "guideUrl": "https://universalmcp.app/mcp/shipengine"
+    },
+    {
+      "slug": "magento-2-x",
+      "name": "Magento 2.X",
+      "category": "E-Commerce & Retail",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/magento-2-x",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/magento-2-x",
+      "guideUrl": "https://universalmcp.app/mcp/magento-2-x"
+    },
+    {
+      "slug": "ebay",
+      "name": "eBay",
+      "category": "E-Commerce & Retail",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/ebay",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/ebay",
+      "guideUrl": "https://universalmcp.app/mcp/ebay"
+    },
+    {
+      "slug": "raisely",
+      "name": "Raisely",
+      "category": "Education & Nonprofit/Civic",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/raisely",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/raisely",
+      "guideUrl": "https://universalmcp.app/mcp/raisely"
+    },
+    {
+      "slug": "codat",
+      "name": "Codat",
+      "category": "ERP & Accounting",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/codat",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/codat",
+      "guideUrl": "https://universalmcp.app/mcp/codat"
+    },
+    {
+      "slug": "signl4",
+      "name": "SIGNL4",
+      "category": "DevOps & IT/Security",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/signl4",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/signl4",
+      "guideUrl": "https://universalmcp.app/mcp/signl4"
+    },
+    {
+      "slug": "lambdatest",
+      "name": "LambdaTest",
+      "category": "DevOps & IT/Security",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/lambdatest",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/lambdatest",
+      "guideUrl": "https://universalmcp.app/mcp/lambdatest"
+    }
+  ]
+}
