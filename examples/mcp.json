@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "stripe": {
+      "url": "https://api.universalmcp.app/mcp/stripe"
+    },
+    "shopify": {
+      "url": "https://api.universalmcp.app/mcp/shopify"
+    },
+    "hubspot": {
+      "url": "https://api.universalmcp.app/mcp/hubspot"
+    }
+  }
+}
