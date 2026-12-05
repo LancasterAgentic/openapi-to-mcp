@@ -7,7 +7,7 @@
 
 Turn any OpenAPI 3.x spec, Swagger 2.0 schema, or REST API into a hosted, remote Streamable HTTP Model Context Protocol (MCP) server without running local Docker containers, writing boilerplate wrappers, or paying per-seat gateway fees. Powered by [UniversalMCP](https://universalmcp.app), every connector speaks standard Streamable HTTP MCP with RFC 9728 OAuth 2.0/2.1 discovery and is **100% free for everyone**.
 
-- **Website & Full Directory (16,893+ Apps):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Directory (100,000+ Apps):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship Hub Endpoint (Streamable HTTP):** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`)
@@ -21,7 +21,7 @@ Turn any OpenAPI 3.x spec, Swagger 2.0 schema, or REST API into a hosted, remote
 1. **Zero Local Server Setup:** Instead of compiling and hosting an OpenAPI-to-MCP proxy on your laptop or cloud VM, connect directly to a live remote Streamable HTTP endpoint (`https://api.universalmcp.app/mcp/<slug>`).
 2. **Automatic OAuth 2.0 / 2.1 Discovery:** Every endpoint publishes standard `/.well-known/oauth-protected-resource` metadata so ChatGPT, Claude, GrokBot, Cursor, VS Code, and Claude Code handle sign-in natively.
 3. **Stateless Pass-Through Architecture:** Tool calls translate directly to live upstream REST/OpenAPI requests using your own account credentials. Zero business records are stored at rest.
-4. **16,893+ Ready-Made API Connectors:** Browse pre-built OpenAPI and REST connectors across every business software category at [https://universalmcp.app/directory/](https://universalmcp.app/directory/), or connect all of your apps through the flagship hub (`https://api.universalmcp.app/mcp`).
+4. **100,000+ Ready-Made API Connectors:** Browse pre-built OpenAPI and REST connectors across every business software category at [https://universalmcp.app/](https://universalmcp.app/), or connect all of your apps through the flagship hub (`https://api.universalmcp.app/mcp`).
 
 ---
 
@@ -153,7 +153,7 @@ Every row below is a live remote Streamable HTTP MCP server with automatic OAuth
 | **SIGNL4** | OpenAPI / REST | `https://api.universalmcp.app/mcp/signl4` | [SIGNL4 MCP Guide](https://universalmcp.app/mcp/signl4) |
 | **LambdaTest** | OpenAPI / REST | `https://api.universalmcp.app/mcp/lambdatest` | [LambdaTest MCP Guide](https://universalmcp.app/mcp/lambdatest) |
 
-Need another app? Browse all **16,893+ live remote MCP servers** at [https://universalmcp.app/directory/](https://universalmcp.app/directory/).
+Need another app? Browse all **100,000+ live remote MCP servers** at [https://universalmcp.app/](https://universalmcp.app/).
 
 ---
 
@@ -171,13 +171,13 @@ Need another app? Browse all **16,893+ live remote MCP servers** at [https://uni
 - **Zero stored business records:** UniversalMCP operates as a stateless pass-through MCP connector. Your credentials never appear in AI chat threads, and business records are never stored at rest or used to train AI models.
 - **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity log and instant 1-click disconnect.
 - **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which modules each user can view or update.
-- **100% free for everyone:** Free for individuals and teams (`$0/month`), unlimited apps, unlimited users, and no credit card required.
+- **100% free for everyone:** Free for individuals and teams (**100% Free** — no credit card, no per-task fees, unlimited users), unlimited apps, unlimited users, and no credit card required.
 
 ---
 
 ## Related UniversalMCP Repositories
 
-- [`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp) - Flagship UniversalMCP Hub (16,893+ Business Apps)
+- [`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp) - Flagship UniversalMCP Hub (100,000+ Business Apps)
 - [`LancasterAgentic/nonprofit-mcp-servers`](https://github.com/LancasterAgentic/nonprofit-mcp-servers) - Nonprofit & Fundraising MCP Servers
 - [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) - Accounting & ERP MCP Servers
 - [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) - Ecommerce, Shipping & Inventory MCP Servers
@@ -191,9 +191,10 @@ Need another app? Browse all **16,893+ live remote MCP servers** at [https://uni
 ## Links & Legal
 
 - **Homepage:** [https://universalmcp.app](https://universalmcp.app)
-- **Full 16,893+ App Directory:** [https://universalmcp.app/directory/](https://universalmcp.app/directory/)
+- **Full 100,000+ App Directory:** [https://universalmcp.app/](https://universalmcp.app/)
 - **Official MCP Registry:** [app.universalmcp/hub](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 - **Glama Connector Listing:** [glama.ai/mcp/connectors/app.universalmcp/hub](https://glama.ai/mcp/connectors/app.universalmcp/hub)
+- **Security & Trust:** [https://universalmcp.app/security](https://universalmcp.app/security)
 - **Privacy Policy:** [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
 - **Terms of Service:** [https://universalmcp.app/terms](https://universalmcp.app/terms)
 - **Contact:** `ops@universalmcp.app`
