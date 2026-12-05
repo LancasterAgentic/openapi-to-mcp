@@ -1,5 +1,6 @@
 # OpenAPI to MCP - Free Remote Streamable HTTP Gateway
 
+[![Connect with Universal MCP](https://universalmcp.app/badge/universal-mcp.svg)](https://universalmcp.app/connect/universal-mcp)
 [![UniversalMCP MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free%20for%20Everyone-16a34a)](https://universalmcp.app)
@@ -8,6 +9,7 @@
 Turn any OpenAPI 3.x spec, Swagger 2.0 schema, or REST API into a hosted, remote Streamable HTTP Model Context Protocol (MCP) server without running local Docker containers, writing boilerplate wrappers, or paying per-seat gateway fees. Powered by [UniversalMCP](https://universalmcp.app), every connector speaks standard Streamable HTTP MCP with RFC 9728 OAuth 2.0/2.1 discovery and is **100% free for everyone**.
 
 - **Website & Full Directory (100,000+ Apps):** [https://universalmcp.app](https://universalmcp.app)
+- **MCP Documentation & Client Setup Guides:** [https://universalmcp.app/docs/mcp](https://universalmcp.app/docs/mcp)
 - **Flagship Hub Endpoint (Streamable HTTP):** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`)
